@@ -1,0 +1,24 @@
+{
+  "name": "gymapp",
+  "version": "1.0.0",
+  "description": "Aplicación web para que el administrador de un gimnasio de barrio pueda gestionar el registro de sus socios.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Martinez0837/GymApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Martinez0837/GymApp/issues"
+  },
+  "homepage": "https://github.com/Martinez0837/GymApp#readme",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
